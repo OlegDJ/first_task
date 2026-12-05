@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="https://www.thymeleaf.org">
+<head>
+    <title>Getting Started: Serving Web Content</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+</head>
+<body>
+<p th:text="'Hello, ' + ${name} + '!'"></p>
+<p>
+    Lorem ipsum dolor sit amet,..
+</p>
+<img th:src="@{/images/test.jpg}" width="600" height="600" alt="Test picture.">
+</body>
+</html>
